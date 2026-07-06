@@ -1,0 +1,16 @@
+brightnessctl
+dunst
+wl-clip-persist
+cliphist
+btop
+eza
+yazi
+wofi
+waybar-git
+powerprofilesctl
+hyprsunset
+hypridle
+hyprlock
+babita-cursor-theme
+catpuccin-mocha-theme
+papirus-icon-theme

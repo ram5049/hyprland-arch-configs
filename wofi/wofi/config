@@ -1,0 +1,10 @@
+mode=drun
+width=340
+height=260
+always_parse_args=true
+show_all=false
+print_command=true
+insensitive=true
+prompt=❯ 
+allow_images=true
+image_size=14

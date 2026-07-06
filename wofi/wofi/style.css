@@ -1,0 +1,69 @@
+/* Unified, ultra-sleek command bar container */
+window {
+    background-color: #0d0f12; /* Inky, deep black canvas */
+    border: 1px solid #7c818c; /* Matches your 1px professional dark steel border */
+    border-radius: 4px;        /* Matches your exact window rounding */
+}
+
+#outer-box {
+    margin: 10px;
+    padding: 0px;
+}
+
+/* Stripped down to a raw, borderless input string */
+#input {
+    margin: 0px 4px 12px 4px;
+    padding: 0px 0px 8px 0px; 
+    background-color: transparent; /* Blends completely into the window */
+    color: #e1e4e6;
+    border: none;
+    /* border-bottom: 1px solid #1a1d24; /* Simple subtle divider line below typing zone */ */
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    box-shadow: none;
+}
+
+#input:focus {
+    border: none;
+    /* border-bottom: 1px solid #7c818c; /* Light up only the underline on focus */ */
+    box-shadow: none;
+}
+
+#scroll {
+    margin-top: 2px;
+}
+
+/* Micro list layout */
+#entry {
+    padding: 4px 6px;
+    margin: 2px 0px;
+    background-color: transparent;
+    border-left: 2px solid transparent; /* Hidden anchor for selection styling */
+    border-radius: 0px; /* Square rows fit better with the accent border */
+}
+
+/* Creative left-border indicator focus */
+#entry:selected {
+    background-color: #13161c; /* Soft dark slate background shift */
+    border-left: 2px solid #7c818c; /* Sharp accent line on the left side of active row */
+}
+
+#entry:selected #text {
+    color: #ffffff; /* Laser crisp text */
+    font-weight: 500;
+}
+
+/* Inactive text */
+#text {
+    color: #828997; /* Steely, low-contrast text for secondary entries */
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+}
+
+/* Microscopic App Icons */
+#img {
+    margin-right: 8px;
+    background-size: contain;
+    min-width: 12px;
+    min-height: 12px;
+}
